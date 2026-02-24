@@ -51,6 +51,20 @@ In Cursor Agent chat, install from marketplace:
 /plugin-add superpowers
 ```
 
+### AdaL
+
+In AdaL, register the marketplace:
+
+```bash
+/plugin marketplace add obra/superpowers-marketplace
+```
+
+Then install the plugin:
+
+```bash
+/plugin install superpowers@superpowers-marketplace
+```
+
 ### Codex
 
 Tell Codex:
