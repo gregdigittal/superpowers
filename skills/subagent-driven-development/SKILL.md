@@ -5,7 +5,7 @@ description: Use when executing implementation plans with independent tasks in t
 
 # Subagent-Driven Development
 
-Execute plan by dispatching fresh subagent per task, with combined spec+quality review after each. In team mode: persistent validator agents eliminate per-review startup overhead and enable cross-task gap detection.
+Execute plan by dispatching fresh subagent per task. Standard Mode: sequential two-pass review after each task — spec compliance first, then code quality. Team Mode: persistent validator agents run combined spec+quality review in a single pass, eliminating per-review startup overhead and enabling cross-task gap detection.
 
 **Core principle:** Fresh subagent per task + evidence-cited review = high quality, fast iteration. Team mode adds persistent validators for speed and cross-task memory.
 
